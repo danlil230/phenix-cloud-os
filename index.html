@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Феник и Рыська OS — CyberDanyaBot & New Year Edition</title>
+  <title>Феник и Рыська OS — CyberDanyaBot & Cat-Windows 5TB</title>
   <style>
     :root {
       --rainbow-1: #ff0055;
@@ -12,20 +12,20 @@
       --rainbow-4: #00ff88;
       --rainbow-5: #00f0ff;
       --rainbow-6: #9d00ff;
-      --bg-studio: #070412;
-      --panel-bg: #130a24;
-      --text-main: #f4f7ff;
+      --bg-studio: #060311;
+      --panel-bg: #140928;
+      --panel-bright: #1c0d38;
+      --text-main: #f6f8ff;
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewport='0 0 24 24'><text y='20' font-size='18'>🎅</text></svg>"), auto;
     }
 
     body {
-      background-color: var(--bg-studio);
+      background: radial-gradient(circle at top, #1f0b3d 0%, #070312 55%, #071b18 100%);
       color: var(--text-main);
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       overflow-x: hidden;
@@ -33,19 +33,19 @@
     }
 
     @keyframes rainbowGlow {
-      0% { filter: drop-shadow(0 0 10px var(--rainbow-1)); border-color: var(--rainbow-1); }
-      20% { filter: drop-shadow(0 0 10px var(--rainbow-2)); border-color: var(--rainbow-2); }
-      40% { filter: drop-shadow(0 0 10px var(--rainbow-3)); border-color: var(--rainbow-3); }
-      60% { filter: drop-shadow(0 0 10px var(--rainbow-4)); border-color: var(--rainbow-4); }
-      80% { filter: drop-shadow(0 0 10px var(--rainbow-5)); border-color: var(--rainbow-5); }
-      100% { filter: drop-shadow(0 0 10px var(--rainbow-6)); border-color: var(--rainbow-6); }
+      0% { filter: drop-shadow(0 0 12px var(--rainbow-1)); border-color: var(--rainbow-1); }
+      20% { filter: drop-shadow(0 0 12px var(--rainbow-2)); border-color: var(--rainbow-2); }
+      40% { filter: drop-shadow(0 0 12px var(--rainbow-3)); border-color: var(--rainbow-3); }
+      60% { filter: drop-shadow(0 0 12px var(--rainbow-4)); border-color: var(--rainbow-4); }
+      80% { filter: drop-shadow(0 0 12px var(--rainbow-5)); border-color: var(--rainbow-5); }
+      100% { filter: drop-shadow(0 0 12px var(--rainbow-6)); border-color: var(--rainbow-6); }
     }
 
     .rainbow-text {
       background: linear-gradient(90deg, var(--rainbow-1), var(--rainbow-2), var(--rainbow-3), var(--rainbow-4), var(--rainbow-5), var(--rainbow-6));
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-      animation: rainbowTextShift 6s linear infinite;
+      animation: rainbowTextShift 5s linear infinite;
       background-size: 400% 400%;
     }
 
@@ -55,7 +55,7 @@
       100% { background-position: 0% 50%; }
     }
 
-    /* Снежинки новогодней атмосферы */
+    /* Снежинки */
     .snow-layer {
       position: fixed;
       inset: 0;
@@ -67,10 +67,10 @@
     .snowflake {
       position: absolute;
       top: -20px;
-      color: rgba(255, 255, 255, 0.75);
+      color: rgba(255, 255, 255, 0.8);
       user-select: none;
       animation: snowFall linear infinite;
-      text-shadow: 0 0 8px rgba(0, 240, 255, 0.5);
+      text-shadow: 0 0 10px rgba(0, 240, 255, 0.65);
     }
 
     @keyframes snowFall {
@@ -79,11 +79,11 @@
       100% { transform: translateY(105vh) translateX(-10px); }
     }
 
-    /* ================= 1. ЗАПУСК ПК ================= */
+    /* ================= 1. ЭКРАН ЗАПУСКА И ОБНОВЛЕНИЯ ================= */
     #boot-overlay {
       position: fixed;
       inset: 0;
-      background: #030107;
+      background: #030108;
       z-index: 9999;
       display: flex;
       flex-direction: column;
@@ -95,13 +95,12 @@
     #boot-post {
       display: none;
       width: 100%;
-      max-width: 850px;
+      max-width: 820px;
       font-family: 'Consolas', monospace;
       color: var(--rainbow-4);
-      font-size: 15px;
-      line-height: 1.5;
-      text-shadow: 0 0 10px var(--rainbow-4);
-      align-self: flex-start;
+      font-size: 14px;
+      line-height: 1.55;
+      text-shadow: 0 0 10px rgba(0, 255, 136, 0.6);
       margin: 0 auto;
     }
 
@@ -123,8 +122,8 @@
     }
 
     .brand-circle {
-      width: 240px;
-      height: 240px;
+      width: 220px;
+      height: 220px;
       border-radius: 50%;
       border: 4px solid var(--rainbow-1);
       animation: rainbowGlow 4s linear infinite;
@@ -132,35 +131,36 @@
       align-items: center;
       justify-content: center;
       background: #140824;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .brand-title {
-      font-size: 34px;
+      font-size: 32px;
       font-weight: 900;
-      letter-spacing: 3px;
+      letter-spacing: 2px;
       text-transform: uppercase;
     }
 
     .brand-subtitle {
       color: var(--rainbow-5);
-      font-size: 14px;
-      letter-spacing: 4px;
+      font-size: 13px;
+      letter-spacing: 3px;
       margin-top: 6px;
     }
 
     #bios-boot-prompt {
       position: absolute;
-      bottom: 35px;
-      background: #190a2e;
+      bottom: 30px;
+      background: #1b0a33;
       border: 2px solid var(--rainbow-5);
       box-shadow: 0 0 20px var(--rainbow-5);
       color: #fff;
-      padding: 12px 24px;
+      padding: 11px 20px;
       border-radius: 10px;
       font-family: 'Consolas', monospace;
-      font-size: 15px;
+      font-size: 14px;
       cursor: pointer;
+      text-align: center;
     }
 
     #boot-win-collab {
@@ -168,35 +168,37 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
+      text-align: center;
     }
 
     .win-collab-container {
       position: relative;
-      width: 220px;
-      height: 180px;
+      width: 200px;
+      height: 165px;
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 35px;
+      margin-bottom: 26px;
     }
 
     .win-squares-bg {
       display: grid;
-      grid-template-columns: repeat(2, 60px);
-      grid-template-rows: repeat(2, 60px);
+      grid-template-columns: repeat(2, 56px);
+      grid-template-rows: repeat(2, 56px);
       gap: 6px;
     }
 
     .win-sq {
       background: linear-gradient(135deg, var(--rainbow-5) 0%, var(--rainbow-6) 100%);
-      border-radius: 4px;
+      border-radius: 5px;
+      box-shadow: 0 0 18px rgba(0, 240, 255, 0.45);
     }
 
     .collab-cats-overlay {
       position: absolute;
-      bottom: -10px;
-      right: -25px;
-      font-size: 80px;
+      bottom: -8px;
+      right: -20px;
+      font-size: 72px;
     }
 
     .win11-spinner {
@@ -206,6 +208,39 @@
       border-top: 4px solid var(--rainbow-3);
       border-radius: 50%;
       animation: spinCircle 0.9s linear infinite;
+      margin-bottom: 14px;
+    }
+
+    #update-progress-wrap {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .update-bar-outer {
+      width: 260px;
+      height: 10px;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--rainbow-5);
+    }
+
+    .update-bar-inner {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, var(--rainbow-4), var(--rainbow-5), var(--rainbow-3));
+      transition: width 0.12s linear;
+    }
+
+    #update-percent-text {
+      font-family: 'Consolas', monospace;
+      font-size: 16px;
+      font-weight: bold;
+      color: var(--rainbow-3);
+      text-shadow: 0 0 10px rgba(255, 238, 0, 0.6);
     }
 
     @keyframes spinCircle {
@@ -221,7 +256,7 @@
       z-index: 10000;
       font-family: 'Consolas', monospace;
       color: var(--rainbow-4);
-      padding: 25px;
+      padding: 20px;
       overflow-y: auto;
     }
 
@@ -229,21 +264,23 @@
       max-width: 820px;
       margin: 0 auto;
       border: 2px solid var(--rainbow-4);
-      box-shadow: 0 0 40px rgba(0, 255, 136, 0.3);
+      box-shadow: 0 0 40px rgba(0, 255, 136, 0.35);
       background: var(--panel-bg);
-      padding: 24px;
-      border-radius: 8px;
+      padding: 22px;
+      border-radius: 10px;
     }
 
     .bios-header {
       border-bottom: 2px solid var(--rainbow-4);
       padding-bottom: 12px;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
       color: var(--rainbow-3);
-      font-size: 20px;
+      font-size: 18px;
       font-weight: bold;
     }
 
@@ -251,38 +288,41 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 14px 12px;
+      flex-wrap: wrap;
+      padding: 14px 10px;
       border-bottom: 1px dashed rgba(0, 255, 136, 0.3);
-      gap: 15px;
+      gap: 12px;
     }
 
     .rainbow-btn {
-      background: #190a2e;
+      background: linear-gradient(135deg, #210e42 0%, #15082b 100%);
       color: var(--text-main);
       border: 2px solid var(--rainbow-5);
-      padding: 9px 18px;
+      padding: 9px 15px;
       font-family: inherit;
-      font-size: 14px;
+      font-size: 13px;
       cursor: pointer;
-      border-radius: 6px;
+      border-radius: 8px;
       font-weight: bold;
       transition: 0.2s;
       text-decoration: none;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
+      gap: 6px;
+      box-shadow: 0 0 14px rgba(0, 240, 255, 0.18);
     }
 
     .rainbow-btn:hover {
       background: var(--rainbow-5);
       color: #000;
-      box-shadow: 0 0 20px var(--rainbow-5);
+      box-shadow: 0 0 22px var(--rainbow-5);
     }
 
     .rainbow-btn.warn {
       border-color: var(--rainbow-1);
-      color: var(--rainbow-1);
+      color: #ff6b9d;
+      box-shadow: 0 0 14px rgba(255, 0, 85, 0.2);
     }
     .rainbow-btn.warn:hover {
       background: var(--rainbow-1);
@@ -290,25 +330,38 @@
     }
 
     .rainbow-btn.xmas {
-      background: linear-gradient(135deg, #c62828 0%, #2e7d32 100%);
+      background: linear-gradient(135deg, #d32f2f 0%, #2e7d32 100%);
       border-color: var(--rainbow-3);
       color: #fff;
+      box-shadow: 0 0 16px rgba(255, 238, 0, 0.28);
     }
     .rainbow-btn.xmas:hover {
-      box-shadow: 0 0 22px rgba(255, 238, 0, 0.65);
+      box-shadow: 0 0 24px rgba(255, 238, 0, 0.7);
       transform: translateY(-1px);
     }
 
-    /* ================= 3. КОШАЧЬЯ WINDOWS ================= */
+    .rainbow-btn.update-pulse {
+      background: linear-gradient(135deg, #ff7b00 0%, #ff0055 100%);
+      border-color: var(--rainbow-3);
+      color: #fff;
+      animation: pulseUpdateBtn 1.2s infinite alternate;
+    }
+
+    @keyframes pulseUpdateBtn {
+      from { box-shadow: 0 0 10px rgba(255, 123, 0, 0.45); transform: scale(1); }
+      to { box-shadow: 0 0 25px rgba(255, 238, 0, 0.9); transform: scale(1.03); }
+    }
+
+    /* ================= 3. МОДЕРНИЗИРОВАННАЯ CAT-WINDOWS 11 (5 ТБ) ================= */
     #cat-windows-overlay {
       display: none;
       position: fixed;
       inset: 0;
-      background: linear-gradient(135deg, #20083b 0%, #0c0218 100%);
+      background: radial-gradient(circle at 20% 20%, #330c5c 0%, #120426 55%, #071724 100%);
       z-index: 9000;
       flex-direction: column;
       justify-content: space-between;
-      padding: 20px;
+      padding: 14px;
       font-family: 'Segoe UI', Tahoma, sans-serif;
     }
 
@@ -316,127 +369,241 @@
       flex: 1;
       display: flex;
       flex-direction: column;
-      gap: 20px;
-      padding: 30px;
+      gap: 14px;
+      overflow-y: auto;
+      padding-bottom: 10px;
+    }
+
+    .cat-win-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: rgba(18, 6, 36, 0.78);
+      border: 1px solid rgba(0, 240, 255, 0.35);
+      padding: 10px 14px;
+      border-radius: 12px;
+    }
+
+    .cat-win-icons-row {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .cat-desktop-shortcut {
+      width: 104px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 12px;
+      padding: 10px 8px;
+      text-align: center;
+      cursor: pointer;
+      transition: 0.2s;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .cat-desktop-shortcut:hover {
+      background: rgba(0, 240, 255, 0.16);
+      border-color: var(--rainbow-5);
+      transform: translateY(-2px);
+    }
+
+    .cat-win-workspace {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 14px;
+      align-items: start;
     }
 
     .cat-win-window {
-      background: rgba(25, 10, 45, 0.9);
+      background: rgba(22, 9, 42, 0.94);
       border: 2px solid var(--rainbow-5);
       border-radius: 12px;
-      max-width: 500px;
-      box-shadow: 0 0 30px rgba(0, 240, 255, 0.3);
+      box-shadow: 0 0 30px rgba(0, 240, 255, 0.28);
       overflow: hidden;
     }
 
     .cat-win-titlebar {
       background: linear-gradient(90deg, var(--rainbow-6), var(--rainbow-5));
-      color: #000;
-      padding: 8px 14px;
-      font-weight: bold;
+      color: #05020d;
+      padding: 8px 12px;
+      font-weight: 800;
+      font-size: 13px;
       display: flex;
       justify-content: space-between;
       align-items: center;
     }
 
     .cat-win-body {
-      padding: 18px;
-      font-size: 14px;
+      padding: 14px;
+      font-size: 13px;
       line-height: 1.5;
-      color: #e0d5ff;
+      color: #e8deff;
+    }
+
+    .cat-notepad-area {
+      width: 100%;
+      min-height: 150px;
+      background: #090314;
+      color: #f4f7ff;
+      border: 1px solid var(--rainbow-4);
+      border-radius: 8px;
+      padding: 10px;
+      font-family: 'Consolas', monospace;
+      font-size: 13px;
+      resize: vertical;
+      outline: none;
+      margin-bottom: 10px;
+    }
+
+    #cat-win-snake-canvas {
+      background: #060210;
+      border: 2px solid var(--rainbow-3);
+      border-radius: 8px;
+      display: block;
+      margin: 0 auto 10px auto;
+      max-width: 100%;
+    }
+
+    .snake-dpad {
+      display: grid;
+      grid-template-columns: repeat(3, 46px);
+      gap: 6px;
+      justify-content: center;
+      margin-top: 8px;
+    }
+
+    /* Кошачье меню Пуск */
+    #cat-start-menu {
+      display: none;
+      position: fixed;
+      bottom: 72px;
+      left: 14px;
+      width: min(340px, calc(100vw - 28px));
+      background: rgba(19, 8, 38, 0.97);
+      border: 2px solid var(--rainbow-3);
+      border-radius: 14px;
+      padding: 14px;
+      box-shadow: 0 0 35px rgba(255, 238, 0, 0.35);
+      z-index: 9100;
+    }
+
+    .start-menu-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid transparent;
+      cursor: pointer;
+      margin-top: 8px;
+      font-weight: 600;
+      font-size: 13px;
+    }
+
+    .start-menu-item:hover {
+      border-color: var(--rainbow-5);
+      background: rgba(0, 240, 255, 0.14);
     }
 
     .cat-win-taskbar {
       height: 50px;
-      background: rgba(15, 5, 30, 0.95);
-      border: 1px solid var(--rainbow-2);
-      border-radius: 10px;
+      background: rgba(14, 5, 28, 0.96);
+      border: 2px solid var(--rainbow-2);
+      border-radius: 12px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 0 20px;
+      padding: 0 14px;
+      gap: 10px;
     }
 
-    /* ================= 4. РАБОЧИЙ СТОЛ ================= */
+    /* ================= 4. РАБОЧИЙ СТОЛ (БЕЗ ВЕРХНЕЙ ЧЁЛКИ!) ================= */
     #desktop {
       display: none;
       min-height: 100vh;
       flex-direction: column;
-      background: linear-gradient(180deg, #180a2e 0%, #07030f 60%, #091d18 100%);
       position: relative;
       z-index: 3;
     }
 
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: var(--panel-bg);
-      border-bottom: 3px solid;
-      border-image: linear-gradient(90deg, var(--rainbow-1), var(--rainbow-3), var(--rainbow-5)) 1;
-      box-shadow: 0 0 35px rgba(157, 0, 255, 0.3);
-      padding: 12px 24px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 15px;
+    main {
+      flex: 1;
+      max-width: 1260px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 14px 14px 86px 14px;
+      z-index: 5;
     }
 
-    .header-left {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .mini-logo {
-      width: 48px;
-      height: 48px;
-      border-radius: 50%;
+    /* Баннер обнаружения новой версии из version.json */
+    #version-alert-banner {
+      display: none;
+      background: linear-gradient(135deg, #2d0b22 0%, #241305 55%, #160a33 100%);
       border: 2px solid var(--rainbow-3);
-      box-shadow: 0 0 15px var(--rainbow-3);
-      display: flex;
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+      box-shadow: 0 0 28px rgba(255, 238, 0, 0.3);
       align-items: center;
-      justify-content: center;
-      background: #190a2e;
-      cursor: pointer;
-      position: relative;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
     }
 
-    .header-actions {
+    /* Компактная панель управления (вместо вырезанной чёлки) */
+    .quick-control-bar {
+      background: rgba(20, 9, 40, 0.92);
+      border: 2px solid rgba(157, 0, 255, 0.55);
+      border-radius: 14px;
+      padding: 10px 12px;
+      margin-bottom: 16px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 10px;
+      justify-content: space-between;
+      gap: 8px;
+      box-shadow: 0 0 24px rgba(157, 0, 255, 0.25);
+    }
+
+    .quick-brand-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    .quick-buttons-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
     }
 
     .coin-badge {
-      background: #241405;
+      background: #261605;
       border: 1px solid var(--rainbow-3);
       color: var(--rainbow-3);
-      padding: 8px 14px;
+      padding: 7px 12px;
       border-radius: 20px;
       font-weight: bold;
-      box-shadow: 0 0 15px rgba(255, 238, 0, 0.3);
-    }
-
-    main {
-      flex: 1;
-      max-width: 1320px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 28px 20px;
-      z-index: 5;
+      font-size: 13px;
+      box-shadow: 0 0 14px rgba(255, 238, 0, 0.28);
     }
 
     /* ШАБЛОН CYBERDANYABOT НА ГЛАВНОМ ЭКРАНЕ */
     .cyberdanya-showcase {
-      background: linear-gradient(135deg, #1b0b33 0%, #0d192b 55%, #1d091b 100%);
+      background: linear-gradient(135deg, #210c3f 0%, #0e1e36 55%, #240a22 100%);
       border: 2px solid var(--rainbow-5);
       border-radius: 18px;
-      padding: 24px;
-      margin-bottom: 24px;
-      box-shadow: 0 0 35px rgba(0, 240, 255, 0.22);
+      padding: 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 0 35px rgba(0, 240, 255, 0.28);
     }
 
     .cyberdanya-top {
@@ -444,54 +611,55 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 18px;
-      padding-bottom: 18px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+      gap: 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
     }
 
     .cyberdanya-badge {
       display: inline-block;
       font-size: 11px;
       font-weight: 800;
-      letter-spacing: 1px;
+      letter-spacing: 0.8px;
       text-transform: uppercase;
       padding: 4px 10px;
       border-radius: 999px;
-      background: rgba(0, 255, 136, 0.15);
+      background: rgba(0, 255, 136, 0.18);
       border: 1px solid var(--rainbow-4);
       color: var(--rainbow-4);
       margin-bottom: 8px;
     }
 
     .cyberdanya-title {
-      font-size: 26px;
+      font-size: 23px;
       font-weight: 900;
       margin-bottom: 6px;
+      line-height: 1.25;
     }
 
     .cyberdanya-lead {
-      font-size: 15px;
-      color: #e4ecff;
+      font-size: 14px;
+      color: #e8f0ff;
       line-height: 1.5;
       max-width: 780px;
     }
 
     .cyberdanya-sub {
-      margin-top: 16px;
-      background: rgba(7, 4, 18, 0.72);
-      border: 1px dashed rgba(255, 238, 0, 0.45);
+      margin-top: 14px;
+      background: rgba(7, 4, 18, 0.78);
+      border: 1px dashed rgba(255, 238, 0, 0.55);
       border-radius: 14px;
-      padding: 16px 18px;
+      padding: 14px 16px;
       font-size: 14px;
       line-height: 1.6;
-      color: #d8e2ff;
+      color: #e2eaff;
     }
 
     .keyword-pill {
       display: inline-block;
       padding: 1px 8px;
       border-radius: 6px;
-      background: rgba(255, 238, 0, 0.16);
+      background: rgba(255, 238, 0, 0.18);
       border: 1px solid var(--rainbow-3);
       color: var(--rainbow-3);
       font-family: 'Consolas', monospace;
@@ -499,30 +667,30 @@
     }
 
     .radio-widget {
-      background: var(--panel-bg);
+      background: var(--panel-bright);
       border: 2px solid var(--rainbow-6);
       border-radius: 14px;
-      padding: 16px 22px;
-      margin-bottom: 24px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 18px;
-      box-shadow: inset 0 0 20px rgba(0,0,0,0.6), 0 0 25px rgba(157, 0, 255, 0.25);
+      gap: 12px;
+      box-shadow: inset 0 0 20px rgba(0,0,0,0.55), 0 0 25px rgba(157, 0, 255, 0.28);
     }
 
     .radio-stations {
       display: flex;
-      gap: 10px;
+      gap: 8px;
       flex-wrap: wrap;
     }
 
     .top-widgets-row {
       display: grid;
       grid-template-columns: 2fr 1fr;
-      gap: 18px;
-      margin-bottom: 28px;
+      gap: 16px;
+      margin-bottom: 20px;
     }
 
     @media (max-width: 850px) {
@@ -530,38 +698,38 @@
     }
 
     .hero-banner {
-      background: linear-gradient(135deg, #2a083b 0%, var(--panel-bg) 100%);
+      background: linear-gradient(135deg, #320947 0%, var(--panel-bg) 100%);
       border: 2px solid var(--rainbow-1);
       border-radius: 16px;
-      padding: 22px;
+      padding: 18px;
       display: flex;
       flex-direction: column;
       justify-content: center;
-      box-shadow: 0 0 30px rgba(255, 0, 85, 0.2);
+      box-shadow: 0 0 30px rgba(255, 0, 85, 0.25);
     }
 
     .ai-analyst-box {
-      background: var(--panel-bg);
+      background: var(--panel-bright);
       border: 2px solid var(--rainbow-5);
       border-radius: 16px;
-      padding: 20px;
+      padding: 18px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      box-shadow: 0 0 30px rgba(0, 240, 255, 0.15);
+      box-shadow: 0 0 30px rgba(0, 240, 255, 0.2);
     }
 
     .games-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-      gap: 18px;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 14px;
     }
 
     .game-card {
-      background: var(--panel-bg);
-      border: 2px solid rgba(157, 0, 255, 0.4);
+      background: linear-gradient(180deg, #1b0c36 0%, #110724 100%);
+      border: 2px solid rgba(157, 0, 255, 0.48);
       border-radius: 14px;
-      padding: 18px;
+      padding: 16px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -596,12 +764,12 @@
     }
 
     .game-icon {
-      font-size: 38px;
-      margin-bottom: 12px;
+      font-size: 34px;
+      margin-bottom: 10px;
     }
 
     .game-title {
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 700;
       margin-bottom: 6px;
       color: #fff;
@@ -609,7 +777,7 @@
 
     .game-desc {
       font-size: 13px;
-      color: #d8cceb;
+      color: #dfd4f2;
       margin-bottom: 12px;
       line-height: 1.4;
     }
@@ -619,10 +787,10 @@
       font-size: 12px;
       color: var(--rainbow-3);
       background: #1a0833;
-      border: 1px dashed rgba(255, 238, 0, 0.4);
+      border: 1px dashed rgba(255, 238, 0, 0.45);
       padding: 4px 8px;
       border-radius: 6px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       display: flex;
       justify-content: space-between;
     }
@@ -630,19 +798,19 @@
     footer {
       background: #05010a;
       border-top: 2px solid var(--rainbow-6);
-      padding: 26px 20px;
+      padding: 22px 16px;
       text-align: center;
       z-index: 5;
-      margin-top: 40px;
+      margin-top: 28px;
     }
 
     .easter-egg-trigger {
       display: inline-block;
-      margin-top: 12px;
+      margin-top: 10px;
       padding: 6px 14px;
       border-radius: 20px;
       font-size: 12px;
-      color: #bfa9e8;
+      color: #cbb8f2;
       border: 1px dashed var(--rainbow-5);
       cursor: pointer;
     }
@@ -653,12 +821,6 @@
       box-shadow: 0 0 15px rgba(255, 238, 0, 0.6);
     }
 
-    body.mobile-optimized { font-size: 14px; }
-    body.mobile-optimized .games-grid { grid-template-columns: 1fr; }
-    body.mobile-optimized header { flex-direction: column; align-items: stretch; gap: 10px; }
-    body.mobile-optimized .header-actions { justify-content: space-between; }
-    body.mobile-optimized .cyberdanya-top { flex-direction: column; align-items: flex-start; }
-
     .modal-backdrop {
       display: none;
       position: fixed;
@@ -667,17 +829,17 @@
       z-index: 500;
       align-items: center;
       justify-content: center;
-      padding: 16px;
+      padding: 14px;
     }
 
     .modal-box {
       background: var(--panel-bg);
       border: 2px solid var(--rainbow-6);
-      box-shadow: 0 0 40px rgba(157, 0, 255, 0.4);
+      box-shadow: 0 0 40px rgba(157, 0, 255, 0.45);
       border-radius: 16px;
       max-width: 720px;
       width: 100%;
-      padding: 22px;
+      padding: 20px;
       position: relative;
       max-height: 92vh;
       overflow-y: auto;
@@ -689,7 +851,7 @@
       align-items: center;
       border-bottom: 1px solid rgba(255, 255, 255, 0.15);
       padding-bottom: 12px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .close-btn {
@@ -718,12 +880,12 @@
       border: 1px solid var(--rainbow-4);
       color: var(--rainbow-4);
       font-family: 'Consolas', monospace;
-      height: 240px;
+      height: 220px;
       overflow-y: auto;
       padding: 12px;
       border-radius: 8px;
       margin-bottom: 12px;
-      font-size: 14px;
+      font-size: 13px;
       line-height: 1.45;
     }
 
@@ -745,8 +907,8 @@
 
     .skins-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
-      gap: 14px;
+      grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+      gap: 12px;
     }
 
     .skin-card {
@@ -757,10 +919,9 @@
       text-align: center;
     }
 
-    /* Адвент-календарь */
     .advent-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
       gap: 10px;
       margin-top: 12px;
     }
@@ -774,6 +935,7 @@
       cursor: pointer;
       transition: 0.2s;
       font-weight: bold;
+      font-size: 13px;
     }
 
     .advent-day:hover {
@@ -782,63 +944,64 @@
     }
 
     .advent-day.opened {
-      background: rgba(0, 255, 136, 0.14);
+      background: rgba(0, 255, 136, 0.16);
       border-color: var(--rainbow-4);
       color: var(--rainbow-4);
     }
 
-    /* Новогодний кот-компаньон в шапке Деда Мороза */
+    /* Кот в новогодней шапке */
     #cat-companion {
       position: fixed;
-      bottom: 18px;
-      left: 18px;
-      background: var(--panel-bg);
+      bottom: 14px;
+      left: 14px;
+      background: rgba(20, 9, 40, 0.95);
       border: 2px solid var(--rainbow-2);
       box-shadow: 0 0 25px rgba(255, 123, 0, 0.5);
       border-radius: 14px;
-      padding: 10px 14px;
+      padding: 8px 12px;
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       z-index: 40;
       cursor: pointer;
     }
 
     .santa-cat-wrap {
       position: relative;
-      font-size: 30px;
+      font-size: 28px;
       line-height: 1;
     }
 
     .santa-hat-badge {
       position: absolute;
-      top: -13px;
+      top: -12px;
       left: -4px;
-      font-size: 20px;
+      font-size: 18px;
       transform: rotate(-18deg);
-      filter: drop-shadow(0 0 6px rgba(255, 0, 85, 0.7));
+      filter: drop-shadow(0 0 6px rgba(255, 0, 85, 0.75));
     }
 
     #toast {
       position: fixed;
-      bottom: 24px;
-      right: 24px;
+      bottom: 20px;
+      right: 16px;
       background: #190a2e;
       border: 2px solid var(--rainbow-3);
       box-shadow: 0 0 25px rgba(255, 238, 0, 0.5);
       color: #fff;
-      padding: 14px 20px;
+      padding: 12px 16px;
       border-radius: 12px;
       z-index: 10001;
       display: none;
       font-weight: 600;
-      max-width: 380px;
+      font-size: 13px;
+      max-width: 340px;
     }
   </style>
 </head>
 <body>
 
-  <!-- Снег -->
+  <!-- Снежинки -->
   <div class="snow-layer" id="snow-layer"></div>
 
   <!-- Аудиопоток Metallica -->
@@ -846,7 +1009,7 @@
     <source src="https://ru.hitmoz.org/song/47954409#" type="audio/mp3">
   </audio>
 
-  <!-- ЭКРАН ЗАПУСКА -->
+  <!-- ЭКРАН ЗАПУСКА / ОБНОВЛЕНИЯ -->
   <div id="boot-overlay">
     <div id="boot-post">
       <div class="ascii-cats">   /\___/\         /\___/\
@@ -858,7 +1021,7 @@
 
     <div id="boot-cats-logo">
       <div class="brand-circle">
-        <svg width="190" height="190" viewBox="0 0 200 200">
+        <svg width="175" height="175" viewBox="0 0 200 200">
           <defs>
             <filter id="glowR"><feGaussianBlur stdDeviation="3" result="cb"/><feMerge><feMergeNode in="cb"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
           </defs>
@@ -876,10 +1039,10 @@
         </svg>
       </div>
       <div class="brand-title rainbow-text">ФЕНИК & РЫСЬКА</div>
-      <div class="brand-subtitle">CYBERDANYABOT • GEMINI API • NEW YEAR</div>
+      <div class="brand-subtitle" id="boot-version-subtitle">CYBERDANYABOT • RELEASE v1.0</div>
     </div>
 
-    <div id="boot-win-collab" style="display:none;">
+    <div id="boot-win-collab">
       <div class="win-collab-container">
         <div class="win-squares-bg">
           <div class="win-sq"></div><div class="win-sq"></div>
@@ -888,6 +1051,13 @@
         <div class="collab-cats-overlay">🐱🎅</div>
       </div>
       <div class="win11-spinner"></div>
+      <div id="update-progress-wrap">
+        <div style="font-size: 13px; color: #d8e6ff;" id="update-stage-label">Скачивание пакета из папки HTML-ки...</div>
+        <div class="update-bar-outer">
+          <div class="update-bar-inner" id="update-bar-inner"></div>
+        </div>
+        <div id="update-percent-text">0%</div>
+      </div>
     </div>
 
     <div id="bios-boot-prompt" onclick="enterBiosDuringBoot()">
@@ -899,8 +1069,8 @@
   <div id="bios-modal">
     <div class="bios-container">
       <div class="bios-header">
-        <span>⚡ FENIK & RYSKA UEFI BIOS (GEMINI & SANTA EDITION)</span>
-        <span style="font-size: 13px; color: var(--rainbow-5);">Доступен только при запуске</span>
+        <span>⚡ FENIK & RYSKA UEFI BIOS (REPO SCANNER)</span>
+        <span style="font-size: 12px; color: var(--rainbow-5);">Доступен только при запуске</span>
       </div>
 
       <div class="bios-row">
@@ -917,7 +1087,7 @@
       <div class="bios-row">
         <div>
           <strong>Печать кода при запуске (POST-лог)</strong>
-          <div style="font-size: 12px; color: #bfa9a8;">Хакерский вывод строк перед стартом</div>
+          <div style="font-size: 12px; color: #bfa9a8;">По умолчанию выключен (включается сам при обновлении)</div>
         </div>
         <button id="bios-post-btn" class="rainbow-btn" onclick="toggleBiosPost()">ВЫКЛ</button>
       </div>
@@ -933,71 +1103,160 @@
         </div>
       </div>
 
-      <div style="margin-top: 24px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;">
-        <button class="rainbow-btn warn" onclick="resetBiosDefaults()">🛠️ Сброс настроек</button>
+      <div style="margin-top: 20px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+        <button class="rainbow-btn warn" onclick="resetBiosDefaults()">🛠️ Сброс BIOS</button>
         <button class="rainbow-btn" onclick="saveAndExitBios()">💾 Сохранить и запустить (F10)</button>
       </div>
     </div>
   </div>
 
-  <!-- КОШАЧЬЯ WINDOWS -->
+  <!-- МОДЕРНИЗИРОВАННАЯ КОШАЧЬЯ WINDOWS 11 (SSD 5 ТБ) -->
   <div id="cat-windows-overlay">
     <div class="cat-win-desktop">
-      <div style="display:flex; justify-content:space-between; align-items:center;">
-        <h2 class="rainbow-text" style="font-size:28px;">🐾 Cat-Windows 11 (SSD 5TB • Gemini & Santa)</h2>
-        <button class="rainbow-btn warn" onclick="exitCatWindows()">↩ Вернуться в основную OS</button>
-      </div>
-      <div class="cat-win-window">
-        <div class="cat-win-titlebar">
-          <span>🐾 CyberDanyaBot_Core.exe</span>
-          <span>_ □ ×</span>
+      <div class="cat-win-topbar">
+        <div>
+          <strong class="rainbow-text" style="font-size: 18px;">🐾 Cat-Windows 11 Pro (SSD 5TB)</strong>
+          <div style="font-size: 12px; color: #cbb8f2;">Кошачий рабочий стол • Меню Пуск • Мини-игры и Блокнот</div>
         </div>
-        <div class="cat-win-body">
-          <strong>Добро пожаловать в кошачью операционную систему!</strong><br>
-          Модуль Gemini API готов к работе, новогодний режим включён, а кот уже в шапке Деда Мороза.
+        <button class="rainbow-btn warn" onclick="exitCatWindows()">↩ Выйти в основную OS</button>
+      </div>
+
+      <!-- Ярлыки на рабочем столе Cat-Windows -->
+      <div class="cat-win-icons-row">
+        <div class="cat-desktop-shortcut" onclick="toggleCatWinApp('cat-snake-window', true)">
+          <div style="font-size: 28px; margin-bottom: 4px;">🐍🐱</div>
+          <div>Игра «Кот-Змейка»</div>
+        </div>
+        <div class="cat-desktop-shortcut" onclick="toggleCatWinApp('cat-notepad-window', true)">
+          <div style="font-size: 28px; margin-bottom: 4px;">📝</div>
+          <div>Кото-Блокнот</div>
+        </div>
+        <div class="cat-desktop-shortcut" onclick="toggleCatStartMenu()">
+          <div style="font-size: 28px; margin-bottom: 4px;">🐾</div>
+          <div>Меню Пуск</div>
+        </div>
+      </div>
+
+      <div class="cat-win-workspace">
+        <!-- Окно игры Кот-Змейка -->
+        <div class="cat-win-window" id="cat-snake-window">
+          <div class="cat-win-titlebar">
+            <span>🐍🐱 Игра «Кот» — Кошачья Змейка (Счёт: <span id="cat-snake-score">0</span>)</span>
+            <button style="background:none; border:none; font-weight:bold; cursor:pointer;" onclick="toggleCatWinApp('cat-snake-window', false)">✕</button>
+          </div>
+          <div class="cat-win-body">
+            <canvas id="cat-win-snake-canvas" width="320" height="220"></canvas>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+              <button class="rainbow-btn" onclick="startCatWinSnake()">🔄 Новая игра</button>
+              <span style="font-size: 12px; color: var(--rainbow-4);">Собирай рыбок 🐟 и лапки!</span>
+            </div>
+            <!-- Сенсорная крестовина для телефона -->
+            <div class="snake-dpad">
+              <div></div>
+              <button class="rainbow-btn" onclick="setCatSnakeDir(0, -1)">▲</button>
+              <div></div>
+              <button class="rainbow-btn" onclick="setCatSnakeDir(-1, 0)">◀</button>
+              <button class="rainbow-btn" onclick="setCatSnakeDir(0, 1)">▼</button>
+              <button class="rainbow-btn" onclick="setCatSnakeDir(1, 0)">▶</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Окно Кото-Блокнота -->
+        <div class="cat-win-window" id="cat-notepad-window">
+          <div class="cat-win-titlebar">
+            <span>📝 Кото-Блокнот — Заметки.txt</span>
+            <button style="background:none; border:none; font-weight:bold; cursor:pointer;" onclick="toggleCatWinApp('cat-notepad-window', false)">✕</button>
+          </div>
+          <div class="cat-win-body">
+            <textarea id="cat-notepad-text" class="cat-notepad-area" placeholder="Напечатай свой текст здесь... Его можно сохранить прямо в системе или скачать файлом .txt!"></textarea>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button class="rainbow-btn" onclick="saveCatNote()">💾 Сохранить заметку</button>
+              <button class="rainbow-btn xmas" onclick="downloadCatNote()">⬇️ Скачать .txt</button>
+            </div>
+          </div>
         </div>
       </div>
     </div>
+
+    <!-- Кошачье меню Пуск -->
+    <div id="cat-start-menu">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+        <strong class="rainbow-text" style="font-size:16px;">🐾 Кошачье меню Пуск</strong>
+        <span style="font-size:11px; color:var(--rainbow-4);">SSD 5 ТБ</span>
+      </div>
+      <div class="start-menu-item" onclick="toggleCatWinApp('cat-snake-window', true); toggleCatStartMenu();">
+        <span>🐍🐱</span>
+        <div>
+          <div>Игра «Кот» (Змейка)</div>
+          <div style="font-size:11px; color:#bfa9e8;">Классическая змейка с кошачьим драйвом</div>
+        </div>
+      </div>
+      <div class="start-menu-item" onclick="toggleCatWinApp('cat-notepad-window', true); toggleCatStartMenu();">
+        <span>📝</span>
+        <div>
+          <div>Кошачий Текстовик (.txt)</div>
+          <div style="font-size:11px; color:#bfa9e8;">Напечатать, сохранить и скачать файл</div>
+        </div>
+      </div>
+      <div class="start-menu-item" onclick="exitCatWindows()">
+        <span>🔄</span>
+        <div>
+          <div>Перезагрузка в Fenik & Ryska OS</div>
+          <div style="font-size:11px; color:#bfa9e8;">Вернуться на главный экран</div>
+        </div>
+      </div>
+    </div>
+
     <div class="cat-win-taskbar">
-      <div style="font-size:20px; cursor:pointer;" onclick="alert('Мяу! Меню Пуск открыто!')">🐾 Пуск</div>
-      <div style="font-family:monospace; color:var(--rainbow-5);">🐱 Cat-Win Connected • Gemini API Ready</div>
+      <button class="rainbow-btn xmas" style="padding: 7px 14px;" onclick="toggleCatStartMenu()">🐾 Пуск</button>
+      <div style="font-family:monospace; font-size:12px; color:var(--rainbow-5);">🐱 Cat-Windows 11 • 5.0 TB NVMe</div>
     </div>
   </div>
 
-  <!-- РАБОЧИЙ СТОЛ -->
+  <!-- РАБОЧИЙ СТОЛ (БЕЗ ВЕРХНЕЙ ЧЁЛКИ) -->
   <div id="desktop">
-    <header>
-      <div class="header-left">
-        <div class="mini-logo" title="Фирменный знак" onclick="playSound('meow')">🐱</div>
+    <main>
+      <!-- Уведомление об обнаружении новой версии в version.json -->
+      <div id="version-alert-banner">
         <div>
-          <h1 class="rainbow-text" style="font-size: 20px; letter-spacing: 1px;">ФЕНИК & РЫСЬКА OS <span style="font-size: 13px;">GEMINI AI & NEW YEAR</span></h1>
-          <div style="font-size: 12px; color: #bfa9e8;">CyberDanyaBot • Адвент-календарь • 15 мини-игр</div>
+          <strong style="color: var(--rainbow-3); font-size: 15px;">⚠️ Ой-ой-ой, обнаружена новая версия! Нажми кнопку перезапуска</strong>
+          <div id="version-alert-details" style="font-size: 12px; color: #e6dcff; margin-top: 3px;">
+            Текущая сборка: v1.0 • В папке HTML-ки доступна новая версия v2.0
+          </div>
+        </div>
+        <button class="rainbow-btn update-pulse" onclick="triggerRepoUpdate()">🔄 Перезапустить и обновить</button>
+      </div>
+
+      <!-- Компактная панель кнопок вместо вырезанной чёлки -->
+      <div class="quick-control-bar">
+        <div class="quick-brand-chip">
+          <span style="font-size: 20px; cursor: pointer;" onclick="playSound('meow')">🐱</span>
+          <span class="rainbow-text">ФЕНИК & РЫСЬКА OS</span>
+          <span id="os-version-pill" style="font-size: 11px; padding: 2px 7px; border-radius: 999px; background: rgba(0, 240, 255, 0.16); border: 1px solid var(--rainbow-5); color: var(--rainbow-5);">v1.0</span>
+        </div>
+
+        <div class="quick-buttons-group">
+          <div class="coin-badge">🐾 <span id="coin-count">250</span></div>
+          <button class="rainbow-btn xmas" onclick="openAdventModal()">🎄 Адвент</button>
+          <button id="shop-top-btn" class="rainbow-btn" style="display: none;" onclick="openSkinsModal()">👑 Скины</button>
+          <button class="rainbow-btn" onclick="openCmdModal()">💻 CMD</button>
+          <button class="rainbow-btn" onclick="openResetModal()">🛠️ Сброс</button>
+          <button class="rainbow-btn warn" onclick="rebootSystem()">🔄 Перезапуск (BIOS)</button>
         </div>
       </div>
 
-      <div class="header-actions">
-        <div class="coin-badge">🐾 <span id="coin-count">250</span> ФеникКоинов</div>
-        <button class="rainbow-btn xmas" onclick="openAdventModal()">🎄 Адвент-календарь</button>
-        <button class="rainbow-btn" style="background:#190a2e;" onclick="toggleMobileMode()">📱 Для телефона</button>
-        <button id="shop-top-btn" class="rainbow-btn" style="display: none;" onclick="openSkinsModal()">👑 Скины</button>
-        <button class="rainbow-btn" onclick="openCmdModal()">💻 CMD</button>
-        <button class="rainbow-btn" onclick="openResetModal()">🛠️ Сброс</button>
-        <button class="rainbow-btn warn" onclick="rebootSystem()">🔄 Перезапуск (BIOS)</button>
-      </div>
-    </header>
-
-    <main>
-      <!-- ================= ШАБЛОН CYBERDANYABOT НА ГЛАВНОМ ЭКРАНЕ ================= -->
+      <!-- ШАБЛОН CYBERDANYABOT НА ГЛАВНОМ ЭКРАНЕ -->
       <section class="cyberdanya-showcase">
         <div class="cyberdanya-top">
           <div>
             <div class="cyberdanya-badge">✨ Новый проект • Gemini API + Модерация</div>
-            <h2 class="cyberdanya-title rainbow-text">Встречайте новый мой любимый бот CyberDanyaBot!</h2>
+            <h1 class="cyberdanya-title rainbow-text">Встречайте новый мой любимый бот CyberDanyaBot!</h1>
             <p class="cyberdanya-lead">
               Тут уже встроенный AI и инструменты для модерации. Приобретай доступ для бота у админа или напиши ему в личку.
             </p>
           </div>
-          <a href="https://t.me/Daniel_razrabot" target="_blank" rel="noopener noreferrer" class="rainbow-btn xmas" style="padding: 13px 22px; font-size: 15px;">
+          <a href="https://t.me/Daniel_razrabot" target="_blank" rel="noopener noreferrer" class="rainbow-btn xmas" style="padding: 12px 20px; font-size: 14px;">
             ✈️ Перейти к админу
           </a>
         </div>
@@ -1007,10 +1266,10 @@
         </div>
       </section>
 
-      <!-- АНАЛОГОВЫЙ / РАДУЖНЫЙ ПУЛЬТ РАДИО -->
+      <!-- Эфирный пульт радио -->
       <div class="radio-widget">
-        <div style="display: flex; align-items: center; gap: 14px;">
-          <span style="font-size: 34px;" id="radio-icon">🔥</span>
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <span style="font-size: 30px;" id="radio-icon">🔥</span>
           <div>
             <strong class="rainbow-text" id="radio-station-title">Эфирный Пульт: [МЕТАЛ: Metallica — Enter Sandman]</strong>
             <div id="radio-track-title" style="font-size: 12px; color: var(--rainbow-5);">Трек: Аудиопоток + Новогодний вайб</div>
@@ -1019,16 +1278,16 @@
         <div class="radio-stations">
           <button class="rainbow-btn" onclick="setRadioStation('rock')">🎸 РОК</button>
           <button class="rainbow-btn" onclick="setRadioStation('pop')">🎹 ПОП (Без слов)</button>
-          <button class="rainbow-btn" style="border-color:var(--rainbow-1); color:var(--rainbow-1);" onclick="setRadioStation('metal')">🔥 МЕТАЛ (Metallica)</button>
+          <button class="rainbow-btn" style="border-color:var(--rainbow-1); color:#ff6b9d;" onclick="setRadioStation('metal')">🔥 МЕТАЛ</button>
           <button class="rainbow-btn" id="radio-toggle-btn" onclick="toggleRadio()">⏸ Пауза</button>
         </div>
       </div>
 
       <div class="top-widgets-row">
         <div class="hero-banner">
-          <h2 class="rainbow-text" style="font-size: 24px; margin-bottom: 6px;">🎄 Новогодний апгрейд + Gemini AI</h2>
-          <p style="color: #d8cceb; font-size: 14px;">
-            Проект возвращён в строй! На коте красуется новогодняя шапка Деда Мороза, открывается адвент-календарь с подарками, а внизу ждут мини-игры для разминки между настройкой CyberDanyaBot.
+          <h2 class="rainbow-text" style="font-size: 21px; margin-bottom: 6px;">🎄 Новогодний апгрейд + Gemini AI</h2>
+          <p style="color: #e4daf7; font-size: 14px; line-height: 1.5;">
+            Верхняя чёлка вырезана — экран сразу начинается с дела! На коте новогодняя шапка Деда Мороза, открывается адвент-календарь с подарками, а внизу ждут 15 мини-игр.
           </p>
         </div>
         <div class="ai-analyst-box">
@@ -1037,8 +1296,8 @@
               <span>🤖</span>
               <strong style="color: var(--rainbow-5);">Gemini AI Помощник</strong>
             </div>
-            <div id="ai-verdict-text" style="font-size: 13px; color: #ede3d2; line-height: 1.4;">
-              «CyberDanyaBot готов к бою! Загляни в адвент-календарь за новогодними коинами.»
+            <div id="ai-verdict-text" style="font-size: 13px; color: #f2ebff; line-height: 1.45;">
+              «CyberDanyaBot готов к работе! Напиши админу слово «ссылка» и настраивай бота.»
             </div>
           </div>
           <button class="rainbow-btn" style="margin-top: 10px; width: 100%; font-size: 12px;" onclick="refreshAiVerdict()">⚡ Обновить подсказку AI</button>
@@ -1049,7 +1308,7 @@
     </main>
 
     <footer>
-      <div style="color: #bfa9e8; font-size: 14px;">
+      <div style="color: #cbb8f2; font-size: 13px;">
         © 2026 Fenik & Ryska Studio • CyberDanyaBot & New Year Edition
       </div>
       <div class="easter-egg-trigger" onclick="triggerFooterEasterEgg()">
@@ -1058,7 +1317,7 @@
     </footer>
   </div>
 
-  <!-- Живой кот в шапке Деда Мороза -->
+  <!-- Кот в шапке Деда Мороза -->
   <div id="cat-companion" onclick="interactWithAiCat()">
     <div class="santa-cat-wrap">
       <span class="santa-hat-badge">🎅</span>
@@ -1077,11 +1336,11 @@
         <h3>🎄 Новогодний Адвент-Календарь</h3>
         <button class="close-btn" onclick="closeAdventModal()">✕</button>
       </div>
-      <p style="color: #d8cceb; font-size: 14px; margin-bottom: 12px;">
-        Открывай окошки календаря и забирай новогодние подарки и ФеникКоины для прокачки!
+      <p style="color: #e4daf7; font-size: 14px; margin-bottom: 10px;">
+        Открывай окошки календаря и забирай новогодние подарки и ФеникКоины!
       </p>
       <div id="advent-grid" class="advent-grid"></div>
-      <div id="advent-reward-box" style="margin-top: 16px; padding: 12px; border-radius: 10px; background: rgba(255,255,255,0.05); color: var(--rainbow-3); font-size: 14px;">
+      <div id="advent-reward-box" style="margin-top: 14px; padding: 12px; border-radius: 10px; background: rgba(255,255,255,0.06); color: var(--rainbow-3); font-size: 13px;">
         Выбери любой день с 1 по 12, чтобы открыть подарок.
       </div>
     </div>
@@ -1092,10 +1351,10 @@
     <div class="modal-box">
       <div class="modal-header">
         <div>
-          <h3 id="modal-game-title" style="font-size: 20px;">Игра</h3>
-          <div id="modal-game-hint" style="font-size: 12px; color: #bfa9e8;">Управление: Мышь / Стрелки / Пробел</div>
+          <h3 id="modal-game-title" style="font-size: 19px;">Игра</h3>
+          <div id="modal-game-hint" style="font-size: 12px; color: #cbb8f2;">Управление: Мышь / Стрелки / Пробел</div>
         </div>
-        <div style="display: flex; align-items: center; gap: 14px;">
+        <div style="display: flex; align-items: center; gap: 12px;">
           <div style="text-align: right;">
             <div style="color: var(--rainbow-3); font-weight: bold;">Счёт: <span id="game-score">0</span></div>
             <div style="font-size: 11px; color: var(--rainbow-4);">Рекорд: <span id="game-highscore">0</span></div>
@@ -1104,9 +1363,9 @@
         </div>
       </div>
       <canvas id="game-canvas" width="600" height="360"></canvas>
-      <div style="margin-top: 14px; display: flex; justify-content: space-between; align-items: center;">
+      <div style="margin-top: 12px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
         <button class="rainbow-btn" onclick="restartCurrentGame()">🔄 Начать заново</button>
-        <span style="font-size: 13px; color: var(--rainbow-4);">Очки автоматически переводятся в ФеникКоины!</span>
+        <span style="font-size: 12px; color: var(--rainbow-4);">Очки переводятся в ФеникКоины!</span>
       </div>
     </div>
   </div>
@@ -1118,8 +1377,8 @@
         <button class="close-btn" onclick="closeCmdModal()">✕</button>
       </div>
       <div id="cmd-output" class="cmd-output">
-        <div>Fenik & Ryska OS [CyberDanyaBot & Gemini API Edition]</div>
-        <div>Введите <strong>help</strong>, <strong>ai_name</strong> или <strong>meow</strong>.</div>
+        <div>Fenik & Ryska OS [CyberDanyaBot & Repo Scanner]</div>
+        <div>Введите <strong>help</strong>, <strong>update</strong>, <strong>ai_name</strong> или <strong>meow</strong>.</div>
       </div>
       <div class="cmd-input-row">
         <input type="text" id="cmd-input" class="cmd-input" placeholder="Введите команду..." onkeydown="if(event.key==='Enter') runCmd()" />
@@ -1134,9 +1393,6 @@
         <h3>👑 Секретный Магазин Скинов</h3>
         <button class="close-btn" onclick="closeSkinsModal()">✕</button>
       </div>
-      <p style="font-size: 14px; color: #d8cceb; margin-bottom: 16px;">
-        Покупай редкие образы:
-      </p>
       <div id="skins-list" class="skins-grid"></div>
     </div>
   </div>
@@ -1147,14 +1403,11 @@
         <h3>🛠️ Центр сброса системы</h3>
         <button class="close-btn" onclick="closeResetModal()">✕</button>
       </div>
-      <p style="color: #d8cceb; font-size: 14px; margin-bottom: 18px; line-height: 1.5;">
-        Выберите вариант сброса:
-      </p>
-      <div style="display: flex; flex-direction: column; gap: 14px;">
+      <div style="display: flex; flex-direction: column; gap: 12px;">
         <div style="background: #190a2e; border: 1px solid var(--rainbow-5); padding: 14px; border-radius: 10px; display: flex; justify-content: space-between; align-items: center; gap: 12px;">
           <div>
             <strong>1. Сброс настроек BIOS</strong>
-            <div style="font-size: 12px; color: #bfa9e8;">Монеты и рекорды сохраняются.</div>
+            <div style="font-size: 12px; color: #cbb8f2;">Монеты и рекорды сохраняются.</div>
           </div>
           <button class="rainbow-btn" onclick="resetBiosDefaults(); closeResetModal();">Сбросить BIOS</button>
         </div>
@@ -1162,7 +1415,7 @@
         <div style="background: #2b0818; border: 1px solid var(--rainbow-1); padding: 14px; border-radius: 10px; display: flex; justify-content: space-between; align-items: center; gap: 12px;">
           <div>
             <strong>2. Полный сброс (Factory Reset)</strong>
-            <div style="font-size: 12px; color: #ff80ab;">Очищает рекорды, монеты и адвент-прогресс.</div>
+            <div style="font-size: 12px; color: #ff80ab;">Возвращает версию v1.0 и очищает прогресс.</div>
           </div>
           <button class="rainbow-btn warn" onclick="fullFactoryReset()">Полный сброс</button>
         </div>
@@ -1173,11 +1426,58 @@
   <div id="toast"></div>
 
   <script>
-    // Генерация снежинок
+    // Дефолтный конфиг сканера репозитория (перекрывается внешним version.json, если он есть в репозитории)
+    const DEFAULT_REPO_MANIFEST = {
+      force_stay_version: '1.0',
+      latest_version: '2.0',
+      folder: 'HTML-ки',
+      target_file: 'HTML-ки/v2.html',
+      changelog: 'Вырезана верхняя чёлка, обновлена Cat-Windows 11 на 5 ТБ (меню Пуск, игра Кот-Змейка, Блокнот с сохранением), новый сигнал BIOS и экран загрузки процентов!'
+    };
+
+    let repoManifest = { ...DEFAULT_REPO_MANIFEST };
+
+    async function scanRepoManifest() {
+      try {
+        const res = await fetch('./version.json?t=' + Date.now(), { cache: 'no-store' });
+        if (res.ok) {
+          const data = await res.json();
+          repoManifest = { ...DEFAULT_REPO_MANIFEST, ...data };
+        }
+      } catch (e) {
+        // Если version.json ещё не создан в репозитории, используем встроенный конфиг
+      }
+      evaluateRepoVersion();
+    }
+
+    function evaluateRepoVersion() {
+      const banner = document.getElementById('version-alert-banner');
+      const details = document.getElementById('version-alert-details');
+      const pill = document.getElementById('os-version-pill');
+      const bootSub = document.getElementById('boot-version-subtitle');
+
+      // Принудительно остаёмся на старой версии, пока пользователь не запустит обновление вручную
+      if (!state.updatedToLatest) {
+        state.currentVersion = repoManifest.force_stay_version || '1.0';
+      } else {
+        state.currentVersion = repoManifest.latest_version || '2.0';
+      }
+
+      pill.textContent = `v${state.currentVersion}`;
+      bootSub.textContent = `CYBERDANYABOT • RELEASE v${state.currentVersion}`;
+
+      if (state.currentVersion !== repoManifest.latest_version) {
+        banner.style.display = 'flex';
+        details.textContent = `Папка «${repoManifest.folder}»: найдена версия v${repoManifest.latest_version} (сейчас v${state.currentVersion}). ${repoManifest.changelog}`;
+      } else {
+        banner.style.display = 'none';
+      }
+    }
+
+    // Снежинки
     (function createSnow() {
       const layer = document.getElementById('snow-layer');
-      const count = 28;
-      for (let i = 0; i < count; i++) {
+      for (let i = 0; i < 26; i++) {
         const flake = document.createElement('div');
         flake.className = 'snowflake';
         flake.textContent = i % 2 === 0 ? '❄' : '•';
@@ -1211,8 +1511,8 @@
 
         if (type === 'click') {
           osc.type = 'triangle';
-          osc.frequency.setValueAtTime(400, now);
-          osc.frequency.exponentialRampToValueAtTime(800, now + 0.05);
+          osc.frequency.setValueAtTime(420, now);
+          osc.frequency.exponentialRampToValueAtTime(840, now + 0.05);
           gain.gain.setValueAtTime(0.06, now);
           gain.gain.exponentialRampToValueAtTime(0.001, now + 0.05);
           osc.start(now); osc.stop(now + 0.05);
@@ -1234,6 +1534,20 @@
             g.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.1 + 0.15);
             o.start(now + idx * 0.1); o.stop(now + idx * 0.1 + 0.15);
           });
+        } else if (type === 'update_chime') {
+          // Новый сигнал при перезагрузке с обновлением
+          const notes = [330, 440, 554.37, 659.25, 880];
+          notes.forEach((freq, idx) => {
+            const o = audioCtx.createOscillator();
+            const g = audioCtx.createGain();
+            o.type = 'triangle';
+            o.frequency.setValueAtTime(freq, now + idx * 0.09);
+            o.connect(g); g.connect(audioCtx.destination);
+            g.gain.setValueAtTime(0.11, now + idx * 0.09);
+            g.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.09 + 0.22);
+            o.start(now + idx * 0.09);
+            o.stop(now + idx * 0.09 + 0.22);
+          });
         } else if (type === 'meow') {
           osc.type = 'sine';
           osc.frequency.setValueAtTime(600, now);
@@ -1247,7 +1561,7 @@
     }
 
     document.addEventListener('click', (e) => {
-      if (e.target.closest('button') || e.target.closest('.game-card') || e.target.closest('.mini-logo')) {
+      if (e.target.closest('button') || e.target.closest('.game-card') || e.target.closest('.cat-desktop-shortcut')) {
         playSound('click');
       }
     });
@@ -1271,13 +1585,13 @@
       if (st.type === 'mp3') {
         stopSynthLoop();
         if (soundEnabled.value) {
-          mp3Player.play().catch(e => console.log("Autoplay blocked:", e));
+          mp3Player.play().catch(() => {});
         }
         showToast('🔥 Включена Metallica!');
       } else {
         mp3Player.pause();
         startSynthLoop(st);
-        showToast(`🎛️ Переключена станция: ${st.title}`);
+        showToast(`🎛️ Станция: ${st.title}`);
       }
     }
 
@@ -1285,24 +1599,13 @@
       radioPlaying = !radioPlaying;
       const btn = document.getElementById('radio-toggle-btn');
       btn.textContent = radioPlaying ? '⏸ Пауза' : '▶ Играть';
-      
       const st = stationsData[currentStation];
       if (st.type === 'mp3') {
-        if (radioPlaying && soundEnabled.value) {
-          mp3Player.play();
-          showToast('🔥 Metallica возобновлена');
-        } else {
-          mp3Player.pause();
-          showToast('🔥 Metallica на паузе');
-        }
+        if (radioPlaying && soundEnabled.value) mp3Player.play();
+        else mp3Player.pause();
       } else {
-        if (radioPlaying) {
-          startSynthLoop(st);
-          showToast('🎛️ Пульт возобновлен');
-        } else {
-          stopSynthLoop();
-          showToast('🎛️ Пульт на паузе');
-        }
+        if (radioPlaying) startSynthLoop(st);
+        else stopSynthLoop();
       }
     }
 
@@ -1332,15 +1635,9 @@
       synthTimer = null;
     }
 
-    function toggleMobileMode() {
-      document.body.classList.toggle('mobile-optimized');
-      showToast(document.body.classList.contains('mobile-optimized') ? '📱 Мобильный режим включён!' : '💻 Обычный режим включён!');
-    }
-
     const state = {
       coins: 250,
       postLogEnabled: false,
-      cmdEnabled: true,
       overclock: 100,
       bootActive: true,
       inBios: false,
@@ -1349,12 +1646,15 @@
       equippedSkin: 'classic',
       highScores: {},
       openedAdventDays: [],
+      currentVersion: '1.0',
+      updatedToLatest: false,
+      catNoteText: 'Привет из Кошачьей Windows на 5 ТБ! Здесь можно писать заметки и играть в Кот-Змейку.',
       aiTitle: 'Gemini Архитектор'
     };
 
     function loadSave() {
       try {
-        const saved = localStorage.getItem('fenik_os_save_v10');
+        const saved = localStorage.getItem('fenik_os_save_v11');
         if (saved) {
           const data = JSON.parse(saved);
           Object.assign(state, data);
@@ -1365,33 +1665,64 @@
 
     function saveState() {
       try {
-        localStorage.setItem('fenik_os_save_v10', JSON.stringify({
+        localStorage.setItem('fenik_os_save_v11', JSON.stringify({
           coins: state.coins,
           postLogEnabled: state.postLogEnabled,
-          cmdEnabled: state.cmdEnabled,
           overclock: state.overclock,
           easterEggFound: state.easterEggFound,
           ownedSkins: state.ownedSkins,
           equippedSkin: state.equippedSkin,
           highScores: state.highScores,
           openedAdventDays: state.openedAdventDays,
+          currentVersion: state.currentVersion,
+          updatedToLatest: state.updatedToLatest,
+          catNoteText: state.catNoteText,
           aiTitle: state.aiTitle,
           soundEnabled: soundEnabled.value
         }));
       } catch (e) {}
     }
 
+    // Скачивание пакета обновления (реальный файл)
+    async function downloadUpdateArtifact() {
+      try {
+        let htmlContent = '';
+        const remoteRes = await fetch('./' + encodeURI(repoManifest.target_file) + '?t=' + Date.now(), { cache: 'no-store' });
+        if (remoteRes.ok) {
+          htmlContent = await remoteRes.text();
+        } else {
+          htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+        }
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `Fenik_Ryska_OS_v${repoManifest.latest_version}.html`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+      } catch (e) {}
+    }
+
+    // Запуск процесса обновления по кнопке
+    function triggerRepoUpdate() {
+      mp3Player.pause();
+      closeGameModal(); closeCmdModal(); closeSkinsModal(); closeResetModal(); closeAdventModal();
+      startBootSequence({ isUpdating: true });
+    }
+
     const ADVENT_GIFTS = [
-      { day: 1, coins: 50, text: '🎄 День 1: Мандариновый заряд и +50 🐾 для старта!' },
-      { day: 2, coins: 75, text: '🤖 День 2: Подсказка Gemini AI — проверь модерацию CyberDanyaBot! +75 🐾' },
+      { day: 1, coins: 50, text: '🎄 День 1: Мандариновый заряд и +50 🐾!' },
+      { day: 2, coins: 75, text: '🤖 День 2: Подсказка Gemini AI — проверь CyberDanyaBot! +75 🐾' },
       { day: 3, coins: 100, text: '❄️ День 3: Снежный буст рекордов! +100 🐾' },
-      { day: 4, coins: 80, text: '🛡️ День 4: Щит модератора активирован на удачу! +80 🐾' },
+      { day: 4, coins: 80, text: '🛡️ День 4: Щит модератора активирован! +80 🐾' },
       { day: 5, coins: 120, text: '🎅 День 5: Дед Мороз Феник делится коинами! +120 🐾' },
-      { day: 6, coins: 90, text: '✨ День 6: Новогодняя искра вдохновения! +90 🐾' },
-      { day: 7, coins: 110, text: '🔑 День 7: Не забудь слово «ссылка» у админа! +110 🐾' },
-      { day: 8, coins: 130, text: '🎁 День 8: Большой подарок под ёлку! +130 🐾' },
-      { day: 9, coins: 100, text: '🐈 День 9: Рыська принесла в лапках +100 🐾!' },
-      { day: 10, coins: 140, text: '🚀 День 10: Турбо-разгон для новых релизов! +140 🐾' },
+      { day: 6, coins: 90, text: '✨ День 6: Новогодняя искра! +90 🐾' },
+      { day: 7, coins: 110, text: '🔑 День 7: Ключевое слово «ссылка» у админа! +110 🐾' },
+      { day: 8, coins: 130, text: '🎁 День 8: Подарок под ёлку! +130 🐾' },
+      { day: 9, coins: 100, text: '🐈 День 9: Рыська принесла +100 🐾!' },
+      { day: 10, coins: 140, text: '🚀 День 10: Турбо-разгон для v2.0! +140 🐾' },
       { day: 11, coins: 150, text: '🌟 День 11: Звёздный бонус Gemini API! +150 🐾' },
       { day: 12, coins: 250, text: '🎆 День 12: Главный новогодний сундук! +250 🐾!' }
     ];
@@ -1463,7 +1794,7 @@
     const AI_QUOTES = [
       "«Gemini AI: CyberDanyaBot со встроенным AI и модерацией готов к новым чатам!»",
       "«Дед Мороз Феник напоминает: в адвент-календаре спрятаны бонусные ФеникКоины!»",
-      "«Чтобы быстро получить ссылку на бота, напиши админу и просто отправь слово «ссылка»!»"
+      "«Чтобы получить ссылку на бот, напиши админу и вставь слово «ссылка»!»"
     ];
 
     function refreshAiVerdict() {
@@ -1477,14 +1808,25 @@
       updateCoinsUI();
       playSound('meow');
       saveState();
-      showToast('🎅 Дед Мороз Феник в шапке поздравляет! (+15 🐾)');
+      showToast('🎅 Дед Мороз Феник поздравляет! (+15 🐾)');
     }
 
     let bootTimers = [];
-    function clearBootTimers() { bootTimers.forEach(t => clearTimeout(t)); bootTimers = []; }
+    let updateInterval = null;
 
-    function startBootSequence() {
+    function clearBootTimers() {
+      bootTimers.forEach(t => clearTimeout(t));
+      bootTimers = [];
+      if (updateInterval) {
+        clearInterval(updateInterval);
+        updateInterval = null;
+      }
+    }
+
+    function startBootSequence(options = {}) {
       clearBootTimers();
+      const isUpdating = Boolean(options.isUpdating);
+
       state.bootActive = true;
       state.inBios = false;
 
@@ -1497,13 +1839,81 @@
       const catsEl = document.getElementById('boot-cats-logo');
       const winCollabEl = document.getElementById('boot-win-collab');
       const promptEl = document.getElementById('bios-boot-prompt');
+      const progressWrap = document.getElementById('update-progress-wrap');
+      const barInner = document.getElementById('update-bar-inner');
+      const percentText = document.getElementById('update-percent-text');
+      const stageLabel = document.getElementById('update-stage-label');
 
       overlay.style.display = 'flex';
       postEl.style.display = 'none';
       catsEl.style.display = 'none';
       winCollabEl.style.display = 'none';
       promptEl.style.display = 'block';
+      progressWrap.style.display = 'none';
+      barInner.style.width = '0%';
+      percentText.textContent = '0%';
 
+      if (isUpdating) {
+        // Режим обновления: POST + анализ BIOS + второй перезапуск с новым сигналом + проценты под логотипом Windows
+        postEl.style.display = 'block';
+        promptEl.style.display = 'none';
+        const linesBox = document.getElementById('post-lines');
+        linesBox.innerHTML = '';
+        const updatePostLines = [
+          'POST: Обнаружен запрос обновления из папки [HTML-ки] ... OK',
+          'BIOS ANALYZER: Проверка таблиц UEFI и раздела Cat-Windows 5TB ... OK',
+          'UPDATE ENGINE: Добавление новых фич и модулей CyberDanyaBot ... OK',
+          'REBOOT: Инициализация повторной перезагрузки с новым сигналом...'
+        ];
+        updatePostLines.forEach((line, idx) => {
+          bootTimers.push(setTimeout(() => {
+            const d = document.createElement('div');
+            d.textContent = '> ' + line;
+            linesBox.appendChild(d);
+          }, idx * 420));
+        });
+
+        // Повторная перезагрузка + новый сигнал в начале + логотип Windows и бегущие проценты
+        bootTimers.push(setTimeout(() => {
+          postEl.style.display = 'none';
+          playSound('update_chime');
+          winCollabEl.style.display = 'flex';
+          progressWrap.style.display = 'flex';
+          stageLabel.textContent = `Скачивание обновления v${repoManifest.latest_version} из «${repoManifest.folder}»...`;
+
+          let pct = 0;
+          updateInterval = setInterval(() => {
+            pct += 4;
+            if (pct > 100) pct = 100;
+            barInner.style.width = pct + '%';
+            percentText.textContent = pct + '%';
+            if (pct === 60) {
+              stageLabel.textContent = 'Установка обновлений и настройка Cat-Windows 5TB...';
+            }
+            if (pct >= 100) {
+              clearInterval(updateInterval);
+              updateInterval = null;
+              state.updatedToLatest = true;
+              state.currentVersion = repoManifest.latest_version || '2.0';
+              saveState();
+              downloadUpdateArtifact();
+
+              bootTimers.push(setTimeout(() => {
+                state.bootActive = false;
+                overlay.style.display = 'none';
+                document.getElementById('desktop').style.display = 'flex';
+                evaluateRepoVersion();
+                setRadioStation('metal');
+                showToast(`🎉 Обновление v${state.currentVersion} установлено и скачано!`);
+              }, 450));
+            }
+          }, 95);
+        }, 2100));
+
+        return;
+      }
+
+      // Обычный запуск: строчки POST по умолчанию выключены (включаются только если пользователь включил в BIOS)
       let delayBeforeCats = 0;
 
       if (state.postLogEnabled) {
@@ -1511,9 +1921,9 @@
         const linesBox = document.getElementById('post-lines');
         linesBox.innerHTML = '';
         const lines = [
-          'Gemini API Bridge ... OK',
-          'CyberDanyaBot Moderation Engine ... OK',
-          'Santa Hat & Advent Calendar ... OK',
+          'POST: Fenik & Ryska UEFI BIOS Check ... OK',
+          'SATA Port 2: SSD 5TB Cat-Windows detected ... OK',
+          'Repo Scanner: version.json checked ... OK',
           'Booting Splash Screen...'
         ];
         lines.forEach((line, idx) => {
@@ -1523,7 +1933,7 @@
             linesBox.appendChild(d);
           }, idx * 350));
         });
-        delayBeforeCats = 2000;
+        delayBeforeCats = 1800;
       }
 
       bootTimers.push(setTimeout(() => {
@@ -1537,7 +1947,7 @@
         catsEl.style.display = 'none';
         promptEl.style.display = 'none';
         winCollabEl.style.display = 'flex';
-      }, delayBeforeCats + 3000));
+      }, delayBeforeCats + 2400));
 
       bootTimers.push(setTimeout(() => {
         if (state.inBios) return;
@@ -1546,25 +1956,166 @@
 
         const selectedDrive = document.getElementById('bios-boot-drive').value;
         if (selectedDrive === 'catwin') {
-          document.getElementById('cat-windows-overlay').style.display = 'flex';
-          showToast('💾 Запущена Кошачья Windows с SSD 5ТБ!');
+          openCatWindows();
         } else {
           document.getElementById('desktop').style.display = 'flex';
           playSound('boot');
           setRadioStation('metal');
           refreshAiVerdict();
+          if (!state.updatedToLatest) {
+            showToast('⚠️ Ой-ой-ой, обнаружена новая версия! Нажми кнопку перезапуска.');
+          }
         }
-      }, delayBeforeCats + 5600));
+      }, delayBeforeCats + 4400));
+    }
+
+    // Управление Cat-Windows 11 на 5 ТБ
+    function openCatWindows() {
+      document.getElementById('cat-windows-overlay').style.display = 'flex';
+      document.getElementById('cat-notepad-text').value = state.catNoteText || '';
+      startCatWinSnake();
+      showToast('💾 Запущена модернизированная Cat-Windows 11 (SSD 5 ТБ)!');
     }
 
     function exitCatWindows() {
+      stopCatWinSnake();
+      document.getElementById('cat-start-menu').style.display = 'none';
       document.getElementById('cat-windows-overlay').style.display = 'none';
       rebootSystem();
+    }
+
+    function toggleCatStartMenu() {
+      const menu = document.getElementById('cat-start-menu');
+      menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
+    }
+
+    function toggleCatWinApp(winId, show) {
+      const el = document.getElementById(winId);
+      el.style.display = show ? 'block' : 'none';
+      if (winId === 'cat-snake-window' && show) {
+        startCatWinSnake();
+      }
+    }
+
+    function saveCatNote() {
+      state.catNoteText = document.getElementById('cat-notepad-text').value;
+      saveState();
+      showToast('💾 Текстовик сохранён в памяти Cat-Windows!');
+    }
+
+    function downloadCatNote() {
+      const text = document.getElementById('cat-notepad-text').value;
+      state.catNoteText = text;
+      saveState();
+      const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Кото_Заметка_5TB.txt';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+      showToast('⬇️ Файл Кото_Заметка_5TB.txt скачан!');
+    }
+
+    // Игра «Кот» (Змейка в Cat-Windows)
+    let catSnakeTimer = null;
+    let catSnake = [];
+    let catSnakeDir = { x: 1, y: 0 };
+    let catSnakeFood = { x: 10, y: 6 };
+    let catSnakeScore = 0;
+
+    function startCatWinSnake() {
+      stopCatWinSnake();
+      catSnake = [{ x: 6, y: 5 }, { x: 5, y: 5 }, { x: 4, y: 5 }];
+      catSnakeDir = { x: 1, y: 0 };
+      catSnakeFood = { x: 11, y: 7 };
+      catSnakeScore = 0;
+      document.getElementById('cat-snake-score').textContent = '0';
+      drawCatWinSnake();
+      catSnakeTimer = setInterval(stepCatWinSnake, 160);
+    }
+
+    function stopCatWinSnake() {
+      if (catSnakeTimer) {
+        clearInterval(catSnakeTimer);
+        catSnakeTimer = null;
+      }
+    }
+
+    function setCatSnakeDir(dx, dy) {
+      if (catSnakeDir.x === -dx && catSnakeDir.y === -dy) return;
+      catSnakeDir = { x: dx, y: dy };
+    }
+
+    function stepCatWinSnake() {
+      const cols = 16;
+      const rows = 11;
+      const head = {
+        x: (catSnake[0].x + catSnakeDir.x + cols) % cols,
+        y: (catSnake[0].y + catSnakeDir.y + rows) % rows
+      };
+      catSnake.unshift(head);
+
+      if (head.x === catSnakeFood.x && head.y === catSnakeFood.y) {
+        catSnakeScore += 10;
+        state.coins += 10;
+        updateCoinsUI();
+        saveState();
+        playSound('score');
+        document.getElementById('cat-snake-score').textContent = catSnakeScore;
+        catSnakeFood = {
+          x: Math.floor(Math.random() * cols),
+          y: Math.floor(Math.random() * rows)
+        };
+      } else {
+        catSnake.pop();
+      }
+      drawCatWinSnake();
+    }
+
+    function drawCatWinSnake() {
+      const c = document.getElementById('cat-win-snake-canvas');
+      if (!c) return;
+      const cx = c.getContext('2d');
+      const cell = 20;
+
+      cx.fillStyle = '#070214';
+      cx.fillRect(0, 0, c.width, c.height);
+
+      cx.strokeStyle = 'rgba(0, 240, 255, 0.1)';
+      for (let x = 0; x <= c.width; x += cell) {
+        cx.beginPath(); cx.moveTo(x, 0); cx.lineTo(x, c.height); cx.stroke();
+      }
+      for (let y = 0; y <= c.height; y += cell) {
+        cx.beginPath(); cx.moveTo(0, y); cx.lineTo(c.width, y); cx.stroke();
+      }
+
+      // Еда (рыбка/энерго-шар)
+      cx.font = '16px Segoe UI';
+      cx.fillText('🐟', catSnakeFood.x * cell + 1, catSnakeFood.y * cell + 16);
+
+      // Кот-змейка
+      catSnake.forEach((seg, index) => {
+        if (index === 0) {
+          cx.fillText('🐱', seg.x * cell + 1, seg.y * cell + 16);
+        } else {
+          cx.fillStyle = index % 2 === 0 ? '#ff7b00' : '#ffee00';
+          cx.fillRect(seg.x * cell + 2, seg.y * cell + 2, cell - 4, cell - 4);
+        }
+      });
     }
 
     window.addEventListener('keydown', (e) => {
       if (state.bootActive && !state.inBios && (e.key === 'Delete' || e.key === 'F2')) {
         enterBiosDuringBoot();
+      }
+      if (document.getElementById('cat-windows-overlay').style.display === 'flex' && document.activeElement.tagName !== 'TEXTAREA') {
+        if (e.key === 'ArrowLeft') setCatSnakeDir(-1, 0);
+        if (e.key === 'ArrowRight') setCatSnakeDir(1, 0);
+        if (e.key === 'ArrowUp') setCatSnakeDir(0, -1);
+        if (e.key === 'ArrowDown') setCatSnakeDir(0, 1);
       }
     });
 
@@ -1578,7 +2129,7 @@
     function rebootSystem() {
       mp3Player.pause();
       closeGameModal(); closeCmdModal(); closeSkinsModal(); closeResetModal(); closeAdventModal();
-      startBootSequence();
+      startBootSequence({ isUpdating: false });
     }
 
     function toggleBiosPost() {
@@ -1605,14 +2156,14 @@
     }
 
     function fullFactoryReset() {
-      localStorage.removeItem('fenik_os_save_v10');
+      localStorage.removeItem('fenik_os_save_v11');
       location.reload();
     }
 
     function saveAndExitBios() {
       saveState();
       document.getElementById('bios-modal').style.display = 'none';
-      startBootSequence();
+      startBootSequence({ isUpdating: false });
     }
 
     function renderGamesGrid() {
@@ -1773,7 +2324,7 @@
           ctx.fillStyle = '#ffee00'; ctx.fill();
         });
         ctx.fillStyle = '#fff'; ctx.font = '15px Segoe UI';
-        ctx.fillText('Кликайте мышкой по светящимся энерго-узлам!', 145, 340);
+        ctx.fillText('Кликайте по светящимся энерго-узлам!', 155, 340);
       } else if (mode === 'pong_brick') {
         ctx.fillStyle = '#00f0ff';
         ctx.fillRect(gameState.playerX - 45, 325, 90, 14);
@@ -1856,7 +2407,7 @@
         card.innerHTML = `
           <div style="font-size: 36px; margin-bottom: 8px;">${s.icon}</div>
           <div style="font-weight: bold; font-size: 15px; margin-bottom: 4px;">${s.name}</div>
-          <div style="font-size: 12px; color: #bfa9e8; margin-bottom: 12px;">${s.desc}</div>
+          <div style="font-size: 12px; color: #cbb8f2; margin-bottom: 12px;">${s.desc}</div>
           <button class="rainbow-btn" style="width:100%;" onclick="buyOrEquipSkin('${s.id}')">
             ${equipped ? '✓ Надето' : (owned ? 'Надеть' : `Купить за ${s.price} 🐾`)}
           </button>
@@ -1909,7 +2460,10 @@
       input.value = '';
 
       if (cmd === 'help') {
-        out.innerHTML += `<div>Команды: <strong>ai_name</strong>, <strong>meow</strong> (+200 монет), <strong>sound</strong>, <strong>skins</strong>, <strong>reboot</strong>.</div>`;
+        out.innerHTML += `<div>Команды: <strong>update</strong>, <strong>ai_name</strong>, <strong>meow</strong> (+200 монет), <strong>sound</strong>, <strong>skins</strong>, <strong>reboot</strong>.</div>`;
+      } else if (cmd === 'update') {
+        closeCmdModal();
+        triggerRepoUpdate();
       } else if (cmd === 'ai_name') {
         const titles = ["Gemini Архитектор", "Повелитель Модерации CyberDanyaBot", "Дед Мороз Программист", "Мастер Релизов"];
         state.aiTitle = titles[Math.floor(Math.random() * titles.length)];
@@ -1945,13 +2499,16 @@
       const t = document.getElementById('toast');
       t.textContent = msg;
       t.style.display = 'block';
-      setTimeout(() => { t.style.display = 'none'; }, 3200);
+      setTimeout(() => { t.style.display = 'none'; }, 3500);
     }
 
     loadSave();
+    updateCoinsUI();
     applySkinUI();
     renderGamesGrid();
-    startBootSequence();
+    scanRepoManifest().then(() => {
+      startBootSequence({ isUpdating: false });
+    });
   </script>
 </body>
-    </html>
+</html>
